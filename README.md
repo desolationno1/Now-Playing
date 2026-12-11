@@ -46,6 +46,17 @@ from each song's cover, so the player changes with every track.
 - Follows whichever music app is playing and mirrors it to the watch
 - Needs notification access (to read media sessions); nothing leaves your devices
 
+## Watch face: Encore
+
+**[Encore](https://github.com/desolationno1/Encore)** is a matching watch face. While music plays
+it shows the song from Now Playing, with little bouncing bars; tap the song to open the player.
+It also has a big clock, animated weather, today's forecast, steps and a choice of colours.
+
+<p align="center">
+  <img src="docs/screenshots/encore.png" width="220" alt="Encore watch face showing a song">
+</p>
+<p align="center"><sub>Encore with demo data</sub></p>
+
 ## Download
 
 Get the latest version from the **[Releases](../../releases/latest)** page. There are two files:
