@@ -39,8 +39,8 @@ from each song's cover, so the player changes with every track.
 - Bezel controls phone volume the rest of the time
 - Queue page with covers; tap a song to jump to it
 - Library browsing for apps that share their library (e.g. Symfonium)
-- Opens automatically when music starts, with a tap-to-open alert as a fallback
-- Tile, watch-face complication and a small watch-face icon while music plays
+- Can open itself when music starts (off by default: turn on "Open automatically" in Settings)
+- Tile, watch-face feeds (including a "now playing" line) and a small watch-face icon while music plays
 
 **On the phone**
 - Follows whichever music app is playing and mirrors it to the watch
