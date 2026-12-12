@@ -49,8 +49,9 @@ from each song's cover, so the player changes with every track.
 ## Watch face: Encore
 
 **[Encore](https://github.com/desolationno1/Encore)** is a matching watch face. While music plays
-it shows the song from Now Playing, with little bouncing bars; tap the song to open the player.
-It also has a big clock, animated weather, today's forecast, steps and a choice of colours.
+it shows the song from Now Playing, with little bouncing bars, in place of tomorrow's forecast;
+tap the song to open the player. It also has a big clock, animated weather, steps and a choice
+of 15 colours.
 
 <p align="center">
   <img src="docs/screenshots/encore.png" width="220" alt="Encore watch face showing a song">
