@@ -58,18 +58,10 @@ of 15 colours.
 </p>
 <p align="center"><sub>Encore with demo data</sub></p>
 
-## Download
+## Getting Now Playing
 
-Get the latest version from the **[Releases](../../releases/latest)** page. There are two files:
-
-1. **Phone:** download `NowPlaying-phone-vX.apk` on your phone, open it, allow "install unknown
-   apps" if asked, then open Now Playing and give it notification access.
-2. **Watch:** Wear OS can't install APKs by tapping them, so the watch app needs
-   [ADB](https://developer.android.com/tools/adb) with Wi-Fi debugging turned on, or a phone app
-   that does it for you (e.g. Wear Installer or Bugjaeger). With ADB:
-   `adb install NowPlaying-watch-vX.apk`.
-
-Only download Now Playing from this page. Copies from anywhere else may have been tampered with.
+**Coming to Google Play.** There's nothing to download here for now. What changed in each version is on
+the **[Releases](../../releases)** page.
 
 Found a bug or have an idea? Open an [issue](../../issues).
 
