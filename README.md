@@ -4,6 +4,8 @@
 
 <h1 align="center">Now Playing</h1>
 
+<p align="center"><b>Coming soon to Google Play.</b> The store link will be added here.</p>
+
 A Wear OS companion that puts whatever music is playing on your phone onto your watch,
 with album art, controls, the queue and your library.
 
@@ -71,8 +73,8 @@ next to it; tap it to open the player. This needs Now Playing 1.4 and Farpath 1.
 
 ## Getting Now Playing
 
-**Coming to Google Play.** There's nothing to download here for now. What changed in each version is on
-the **[Releases](../../releases)** page.
+**Coming soon to Google Play.** The store link will be added here. Until then, there's nothing to
+download. What changed in each version is on the **[Releases](../../releases)** page.
 
 Found a bug or have an idea? Open an [issue](../../issues).
 
