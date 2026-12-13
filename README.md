@@ -58,6 +58,17 @@ of 15 colours.
 </p>
 <p align="center"><sub>Encore with demo data</sub></p>
 
+## Watch face: Farpath
+
+**[Farpath](https://github.com/desolationno1/Farpath)** is a landscape watch face whose light follows
+your day. While music plays, the song's name takes the place of the date, with a small wave flowing
+next to it; tap it to open the player. This needs Now Playing 1.4 and Farpath 1.5.
+
+<p align="center">
+  <img src="docs/screenshots/farpath.png" width="220" alt="Farpath watch face showing a song">
+</p>
+<p align="center"><sub>Farpath with demo data</sub></p>
+
 ## Getting Now Playing
 
 **Coming to Google Play.** There's nothing to download here for now. What changed in each version is on
